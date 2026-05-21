@@ -12,7 +12,7 @@ class Solution {
             k++;
             i++;
         }
-        else
+          else
         {
             temp[k]=nums2[j];
             k++;
